@@ -1,0 +1,21 @@
+# Go build outputs
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Dependency directories
+vendor/
+
+# Environment files
+.env
+.env.*
+
+# IDE/editor files
+*.swp
+*.swo
+*.idea/
+.vscode/
+ .gitgnore
