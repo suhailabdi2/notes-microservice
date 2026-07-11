@@ -6,6 +6,7 @@
 *.test
 *.out
 
+main
 # Dependency directories
 vendor/
 
@@ -18,4 +19,4 @@ vendor/
 *.swo
 *.idea/
 .vscode/
- .gitgnore
+.gitgnore
