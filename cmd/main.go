@@ -21,7 +21,7 @@ func main() {
 	ConnectionString := os.Getenv("NOTES_DB_URL")
 	pool, err := db.ConnectDB(ConnectionString)
 	if err != nil {
-		log.Fatal("Error s=connecting to the db")
+		log.Fatal("Error connecting to the db", err)
 	}
 	fmt.Println("Connected to the database")
 	listener, err := net.Listen("tcp", ":"+GRPCPort)
